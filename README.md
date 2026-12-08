@@ -26,18 +26,23 @@ My work focuses on enterprise systems, digital transformation, process improveme
 
 ## Professional Experience
 
-- **Software Implementation Specialist** — Healthcare information systems
-- **NOC & Automation Engineer** — Payment operations and transaction monitoring
+- **Software Solutions Specialist** — Healthcare information systems
 - **IT Consultant** — Technology adoption, process improvement, and business support
-- **Senior Systems Solutions Implementer** — ERP, SaaS, e-commerce, and POS solutions
+- **Senior Systems Solutions ** — ERP, SaaS, e-commerce, and POS solutions
 - **IT Engineer** — Infrastructure and enterprise technology support
 
-## Key Platforms & Capabilities
+## Technical Capabilities & Systems Architecture
 
-**Business Systems:** Odoo, ERP, SaaS, E-commerce, POS, EHR  
-**Integration:** Tyk API Gateway, REST APIs, Payment Gateways, WhatsApp API  
-**Operations:** Grafana, Zabbix, FortiSIEM, Jira Service Management  
-**Technology Foundations:** Microsoft 365, Linux, Windows Server, Active Directory, Networking
+- Enterprise application implementation, configuration, and functional customization
+- REST API integration, API gateway management, authentication, routing, and service connectivity
+- Payment technology operations across POS, EPG, ECR, SoftPOS, and payment gateways
+- Observability using Grafana, Zabbix, and FortiSIEM for monitoring, alerting, incident analysis, and operational visibility
+- Enterprise infrastructure administration across Microsoft 365, Windows Server, Linux, Active Directory, TCP/IP, VLANs, VPNs, and Cisco environments
+- IT service management using Jira Service Management, including incident, request, escalation, and change coordination
+- Functional testing, UAT, defect tracking, deployment readiness, go-live support, and post-implementation stabilization
+- System integration across business applications, databases, communication channels, and external service providers
+- Identity and access concepts including SSO, MFA, RBAC, and secure user provisioning
+- Workflow automation, data exchange, operational reporting, and process optimization
 
 ## Selected Areas of Work
 
