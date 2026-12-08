@@ -1,45 +1,52 @@
 # Mohammed Wasfi
 
-### Business Technology & Systems Solutions Specialist
+### Business IT & Digital Transformation Specialist
 
-I design, implement, and integrate technology solutions that improve business operations and enable digital transformation.
+I help organizations turn business requirements into reliable technology solutions.
 
-My work connects business requirements with technical capabilities across enterprise systems, FinTech, electronic payments, telecommunications, healthcare information systems, automation, and IT consulting.
+My work focuses on enterprise systems, digital transformation, process improvement, system implementation, integration, automation, and operational visibility across FinTech, healthcare, telecommunications, and business services.
 
-## What I Do
+## Business IT Focus
 
-- Enterprise systems implementation and optimization
-- ERP, SaaS, e-commerce, and POS solutions
-- Payment infrastructure and transaction monitoring
-- API gateway management and secure integrations
-- Business process analysis and automation
+- Business and process analysis
+- Enterprise systems and ERP implementation
+- Digital transformation initiatives
+- Systems integration and API management
+- Workflow automation and operational improvement
+- FinTech, electronic payments, POS, and SaaS operations
 - Healthcare information systems implementation
-- IT operations, infrastructure, and service management
-- Functional testing, UAT, training, and go-live support
+- Stakeholder coordination, training, UAT, and go-live support
 
-## Core Technologies & Platforms
+## How I Create Value
 
-**Enterprise & Business:** Odoo, ERP, SaaS, POS, E-commerce, EHR  
-**Observability & Operations:** Grafana, Zabbix, FortiSIEM, Jira Service Management  
-**Integration & Automation:** Tyk, REST APIs, Payment Gateways, WhatsApp API, Automation  
-**Infrastructure:** Linux, Ubuntu, Windows Server, Microsoft 365, Active Directory, Cisco, TCP/IP, VPN
-
-## Selected Work
-
-- FinTech observability and payment monitoring
-- API gateway and integration solutions
-- ERP and business operations platforms
-- Healthcare information systems
-- Inventory and consumption management
-- E-commerce and POS solutions
+- Translate business needs into practical technology solutions
+- Improve processes, visibility, and operational efficiency
+- Coordinate between business teams, users, vendors, and technical teams
+- Lead configuration, integration, testing, adoption, and continuous improvement
 
 ## Professional Experience
 
 - **Software Implementation Specialist** — Healthcare information systems
-- **NOC & Automation Engineer** — Payment infrastructure and transaction monitoring
-- **IT Consultant** — IT support, AI adoption, and process improvement
-- **Senior Systems Solutions Implementer** — ERP, SaaS, e-commerce, and POS
-- **IT Engineer** — Infrastructure and network support
+- **NOC & Automation Engineer** — Payment operations and transaction monitoring
+- **IT Consultant** — Technology adoption, process improvement, and business support
+- **Senior Systems Solutions Implementer** — ERP, SaaS, e-commerce, and POS solutions
+- **IT Engineer** — Infrastructure and enterprise technology support
+
+## Key Platforms & Capabilities
+
+**Business Systems:** Odoo, ERP, SaaS, E-commerce, POS, EHR  
+**Integration:** Tyk API Gateway, REST APIs, Payment Gateways, WhatsApp API  
+**Operations:** Grafana, Zabbix, FortiSIEM, Jira Service Management  
+**Technology Foundations:** Microsoft 365, Linux, Windows Server, Active Directory, Networking
+
+## Selected Areas of Work
+
+- FinTech observability and payment operations
+- API gateway and enterprise integration
+- ERP and business operations platforms
+- Healthcare information systems
+- Inventory and consumption management
+- IT service management and automation
 
 ## Certifications & Training
 
@@ -52,4 +59,4 @@ My work connects business requirements with technical capabilities across enterp
 - [LinkedIn](https://www.linkedin.com/in/mohammed-wasfi1/)
 - [Website](https://mwasfi.com)
 
-> Connecting business with technology.
+> Connecting business needs with technology that works.
