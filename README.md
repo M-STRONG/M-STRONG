@@ -1,19 +1,55 @@
-# Hi, I'm Mohammed 👋
+# Mohammed Wasfi
 
-Frontend developer from Iraq focused on building practical web experiences.
+### Business Technology & Systems Solutions Specialist
 
-### What I work with
-- TypeScript, JavaScript, React, and Next.js
-- Responsive UI and modern frontend development
-- APIs, authentication, and full-stack projects
+I design, implement, and integrate technology solutions that improve business operations and enable digital transformation.
 
-### Featured projects
-- [Evently-app](https://github.com/M-STRONG/Evently-app)
-- [MWJ-blog](https://github.com/M-STRONG/MWJ-blog)
-- [Authentication-with-NodeJs-Express](https://github.com/M-STRONG/Authentication-with-NodeJs-Express)
+My work connects business requirements with technical capabilities across enterprise systems, FinTech, electronic payments, telecommunications, healthcare information systems, automation, and IT consulting.
 
-### Connect
-- [LinkedIn](https://www.linkedin.com/in/mohammedwj)
-- [X](https://twitter.com/E3F0_)
+## What I Do
 
-Thanks for visiting my profile!
+- Enterprise systems implementation and optimization
+- ERP, SaaS, e-commerce, and POS solutions
+- Payment infrastructure and transaction monitoring
+- API gateway management and secure integrations
+- Business process analysis and automation
+- Healthcare information systems implementation
+- IT operations, infrastructure, and service management
+- Functional testing, UAT, training, and go-live support
+
+## Core Technologies & Platforms
+
+**Enterprise & Business:** Odoo, ERP, SaaS, POS, E-commerce, EHR  
+**Observability & Operations:** Grafana, Zabbix, FortiSIEM, Jira Service Management  
+**Integration & Automation:** Tyk, REST APIs, Payment Gateways, WhatsApp API, Automation  
+**Infrastructure:** Linux, Ubuntu, Windows Server, Microsoft 365, Active Directory, Cisco, TCP/IP, VPN
+
+## Selected Work
+
+- FinTech observability and payment monitoring
+- API gateway and integration solutions
+- ERP and business operations platforms
+- Healthcare information systems
+- Inventory and consumption management
+- E-commerce and POS solutions
+
+## Professional Experience
+
+- **Software Implementation Specialist** — Healthcare information systems
+- **NOC & Automation Engineer** — Payment infrastructure and transaction monitoring
+- **IT Consultant** — IT support, AI adoption, and process improvement
+- **Senior Systems Solutions Implementer** — ERP, SaaS, e-commerce, and POS
+- **IT Engineer** — Infrastructure and network support
+
+## Certifications & Training
+
+- Tyk Practitioner Certificate
+- Odoo 18 Functional Training
+- AWS Cloud Practitioner Training
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/mohammed-wasfi1/)
+- [Website](https://mwasfi.com)
+
+> Connecting business with technology.
