@@ -26,8 +26,8 @@ REST APIs · Tyk API Gateway · Payment integrations · Workflow automation · D
 **Operations & Service Management**  
 Grafana · Zabbix · FortiSIEM · Jira Service Management · Incident and change coordination
 
-**Technology Foundation**  
-Microsoft 365 · Windows Server · Linux · Active Directory · Networking · VPN · TCP/IP
+**Infrastructure & Systems Administration**  
+Enterprise networking · TCP/IP · VPN · Network troubleshooting · Windows Server · Linux · Active Directory · Microsoft 365
 
 ## Experience Highlights
 
