@@ -1,59 +1,51 @@
 # Mohammed Wasfi
 
-### Business IT & Digital Transformation Specialist
+### Business IT & Enterprise Systems Specialist
 
-I help organizations turn business requirements into reliable technology solutions.
+I help organizations turn business needs into reliable technology solutions.
 
-My work focuses on enterprise systems, digital transformation, process improvement, system implementation, integration, automation, and operational visibility across FinTech, healthcare, telecommunications, and business services.
+My work sits at the intersection of business operations and technology, with a focus on enterprise systems, digital transformation, process improvement, systems integration, and technology adoption.
 
-## Business IT Focus
+## What I Do
 
-- Business and process analysis
-- Enterprise systems and ERP implementation
-- Digital transformation initiatives
-- Systems integration and API management
-- Workflow automation and operational improvement
-- FinTech, electronic payments, POS, and SaaS operations
-- Healthcare information systems implementation
-- Stakeholder coordination, training, UAT, and go-live support
+- Analyze business processes and translate requirements into practical solutions
+- Implement and optimize ERP, SaaS, POS, e-commerce, and healthcare systems
+- Connect business applications through APIs, integrations, and automation
+- Improve operational visibility through monitoring, reporting, and service management
+- Coordinate configuration, testing, UAT, training, go-live, and post-implementation support
+- Work with business teams, users, vendors, and technical stakeholders
 
-## How I Create Value
+## Professional Focus
 
-- Translate business needs into practical technology solutions
-- Improve processes, visibility, and operational efficiency
-- Coordinate between business teams, users, vendors, and technical teams
-- Lead configuration, integration, testing, adoption, and continuous improvement
+**Business Systems**  
+ERP implementation · Odoo · SaaS operations · POS · E-commerce · Healthcare information systems
 
-## Professional Experience
+**Integration & Automation**  
+REST APIs · Tyk API Gateway · Payment integrations · Workflow automation · Data exchange
 
-- **Software Solutions Specialist** — Healthcare information systems
-- **IT Consultant** — Technology adoption, process improvement, and business support
-- **Senior Systems Solutions ** — ERP, SaaS, e-commerce, and POS solutions
-- **IT Engineer** — Infrastructure and enterprise technology support
+**Operations & Service Management**  
+Grafana · Zabbix · FortiSIEM · Jira Service Management · Incident and change coordination
 
-## Technical Capabilities & Systems Architecture
+**Technology Foundation**  
+Microsoft 365 · Windows Server · Linux · Active Directory · Networking · VPN · TCP/IP
 
-- Enterprise application implementation, configuration, and functional customization
-- REST API integration, API gateway management, authentication, routing, and service connectivity
-- Payment technology operations across POS, EPG, ECR, SoftPOS, and payment gateways
-- Observability using Grafana, Zabbix, and FortiSIEM for monitoring, alerting, incident analysis, and operational visibility
-- Enterprise infrastructure administration across Microsoft 365, Windows Server, Linux, Active Directory, TCP/IP, VLANs, VPNs, and Cisco environments
-- IT service management using Jira Service Management, including incident, request, escalation, and change coordination
-- Functional testing, UAT, defect tracking, deployment readiness, go-live support, and post-implementation stabilization
-- System integration across business applications, databases, communication channels, and external service providers
-- Identity and access concepts including SSO, MFA, RBAC, and secure user provisioning
-- Workflow automation, data exchange, operational reporting, and process optimization
+## Experience Highlights
 
-## Selected Areas of Work
+- Software Implementation Specialist in healthcare information systems
+- IT Consultant focused on technology adoption and process improvement
+- Senior Systems Solutions Implementer across ERP, SaaS, e-commerce, and POS
+- IT Engineer supporting infrastructure and enterprise technology
 
-- FinTech observability and payment operations
-- API gateway and enterprise integration
-- ERP and business operations platforms
-- Healthcare information systems
-- Inventory and consumption management
+## Selected Areas
+
+- FinTech and electronic payment operations
+- Enterprise systems and ERP
+- Healthcare technology
+- API management and systems integration
+- Digital transformation and process optimization
 - IT service management and automation
 
-## Certifications & Training
+## Certifications
 
 - Tyk Practitioner Certificate
 - Odoo 18 Functional Training
@@ -62,6 +54,6 @@ My work focuses on enterprise systems, digital transformation, process improveme
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/mohammed-wasfi1/)
-- [Website](https://mwasfi.com)
+- [Website](https://mwasfi.com/)
 
-> Connecting business needs with technology that works.
+> Connecting business operations with technology that works.
